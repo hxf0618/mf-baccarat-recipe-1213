@@ -12,7 +12,7 @@ Ruby Air, an original inspired-by home fragrance recipe: ambroxan, amberwood, sa
 python3 main.py
 ```
 
-Design note: An original inspired-by home fragrance recipe with proportions and maceration. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: An original inspired-by home fragrance recipe with proportions and maceration. Amber-woody materials carry the body, saffron and jasmine give the opening lift, and the recipe says plainly that it is inspired by, not the commercial formula.
 
 ---
 
